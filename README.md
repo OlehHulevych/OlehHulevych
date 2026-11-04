@@ -1,4 +1,4 @@
-# 🚀 Oleh Hulevych - Fullstack & .NET Developer
+# 🚀 Oleh Hulevych - .NET/Spring boot developer
 
 👋 **Hi there!**  
 I'm a software developer passionate about building **scalable, secure, and user-friendly applications**.  
@@ -8,8 +8,8 @@ I specialize in **ASP.NET Core**, **RESTful APIs**, **database design**, and mod
 
 ## 🛠️ Skills & Technologies
 
-- **Languages:** C#, JavaScript, TypeScript, SQL  
-- **Backend:** ASP.NET Core, Web API, Entity Framework Core, LINQ, JWT Authentication  
+- **Languages:** C#, Java, JavaScript, TypeScript, SQL, 
+- **Backend:** ASP.NET Core, Spring boot, Hibernamet Web API, Entity Framework Core, LINQ, JWT Authentication  
 - **Frontend:** React, HTML, CSS  
 - **Databases:** PostgreSQL, SQL Server, MySQL 
 - **DevOps:** Docker, GitHub Actions (CI/CD)  
